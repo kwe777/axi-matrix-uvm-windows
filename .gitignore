@@ -3,8 +3,8 @@ __pycache__/
 *.zip
 *.ppt*
 build_win/
-logs/*
-!logs/README.md
+**/logs/*
+!**/logs/README.md
 uvm-local/
 work/
 *.ucdb

@@ -1,8 +1,13 @@
 __pycache__/
 *.log
 *.zip
-*.pptx
-axi_full_2m3s_uvm_code/
+*.ppt*
 build_win/
-logs/
+logs/*
+!logs/README.md
 uvm-local/
+work/
+*.ucdb
+*.wlf
+transcript
+modelsim.ini

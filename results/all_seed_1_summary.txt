@@ -1,0 +1,16 @@
+PASS axi_smoke_single_rw_test  Scoreboard summary: pass=2 fail=0 writes=1 reads=1
+PASS axi_all_path_basic_test  Scoreboard summary: pass=18 fail=0 writes=6 reads=6
+PASS axi_burst_len_sweep_test  Scoreboard summary: pass=36 fail=0 writes=5 reads=5
+PASS axi_burst_data_integrity_test  Scoreboard summary: pass=36 fail=0 writes=5 reads=5
+PASS axi_write_strobe_test  Scoreboard summary: pass=6 fail=0 writes=5 reads=1
+PASS axi_multi_master_same_slave_test  Scoreboard summary: pass=10 fail=0 writes=2 reads=2
+PASS axi_multi_master_diff_slave_test  Scoreboard summary: pass=18 fail=0 writes=2 reads=2
+PASS axi_outstanding_write_test  Scoreboard summary: pass=20 fail=0 writes=4 reads=4
+PASS axi_outstanding_read_test  Scoreboard summary: pass=16 fail=0 writes=0 reads=4
+PASS axi_out_of_order_read_test  Scoreboard summary: pass=16 fail=0 writes=0 reads=4
+PASS axi_out_of_order_write_resp_test  Scoreboard summary: pass=20 fail=0 writes=4 reads=4
+FAIL axi_downstream_backpressure_test  Scoreboard summary: pass=43 fail=5 writes=16 reads=8
+FAIL axi_master_backpressure_test  Scoreboard summary: pass=33 fail=4 writes=14 reads=6
+FAIL axi_deadlock_stress_test  Scoreboard summary: pass=144 fail=17 writes=22 reads=23
+PASS axi_error_boundary_test  Scoreboard summary: pass=4 fail=0 writes=0 reads=2
+12/15 tests passed

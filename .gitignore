@@ -1,0 +1,8 @@
+__pycache__/
+*.log
+*.zip
+*.pptx
+axi_full_2m3s_uvm_code/
+build_win/
+logs/
+uvm-local/
